@@ -141,19 +141,19 @@ const products = [
 
   // VERBUNDFEUERWERK
   
-  { id: "V1", name: "Rebel Yell", stock: 4, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "55", price: 79.00, oldPrice: 89.00, nem: "885g" },
+  { id: "V1", name: "Rebel Yell", stock: 3, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "55", price: 79.00, oldPrice: 89.00, nem: "885g" },
   { id: "V11", name: "Smooth Operator", stock: 2, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Pyro Specials", shots: "100", price: 229.00, oldPrice: 249.00, nem: "2000g" },
   { id: "V12", name: "Time to Shine (ABVERKAUF!)", stock: 1, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Pyro Specials", shots: "266", price: 279.00, oldPrice: 299.00, nem: "3496g" },
   { id: "V13", name: "Okazja (ABVERKAUF!)", stock: 1, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Iskra)", shots: "128", price: 89.00, oldPrice: 99.00, nem: "794g" },
   { id: "V14", name: "Kiss From Hell", stock: 2, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Pyro Specials", shots: "91", price: 129.00, oldPrice: 149.00, nem: "1500g" },
   { id: "V15", name: "Wilk (Batch 2023)", stock: 0, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Iskra)", shots: "99", price: 99.00, oldPrice: 119.00, nem: "907g" },
   { id: "V16", name: "Boom Box XL (ABVERKAUF!)", stock: 0, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Pyro Specials", shots: "218", price: 299.00, oldPrice: 349.00, nem: "3974g" },
-  { id: "V17", name: "Candy Mountain (NEU)", stock: 5, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "100", price: 119.00, oldPrice: 139.00, nem: "1600g" },
-  { id: "V18", name: "Coconut Grove (NEU)", stock: 2, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Argento", shots: "144", price: 149.00, oldPrice: 169.00, nem: "1987g" },
+  { id: "V17", name: "Candy Mountain (NEU)", stock: 4, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "100", price: 119.00, oldPrice: 139.00, nem: "1600g" },
+  { id: "V18", name: "Coconut Grove (NEU)", stock: 1, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Argento", shots: "144", price: 149.00, oldPrice: 169.00, nem: "1987g" },
   { id: "V19", name: "Reborn Phoenix (EXKLUSIV AM STAND)", stock: -1, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "ProXplosion", shots: "99", price: 189.00, oldPrice: 219.00, nem: "1785g" },
   { id: "V20", name: "El Toro (NEU)", stock: 9, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Lesli", shots: "101", price: 129.00, oldPrice: 149.00, nem: "1974g" },
   { id: "V21", name: "Big in Japan (EXKLUSIV AM STAND)", stock: 4, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "76", price: 89.00, oldPrice: 99.00, nem: "988g" },
-  { id: "V22", name: "Final Impact (NEU)", stock: 6, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Pyro Specials", shots: "92", price: 139.00, oldPrice: 149.00, nem: "1500g" },
+  { id: "V22", name: "Final Impact (NEU)", stock: 4, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Pyro Specials", shots: "92", price: 139.00, oldPrice: 149.00, nem: "1500g" },
   { id: "V2", name: "Szakal", stock: 0, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Iskra)", shots: "99", price: 79.00, oldPrice: 89.00, nem: "907g" },
   { id: "V3", name: "Minerva Reconquista", stock: 0, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Argento", shots: "144", price: 149.00, oldPrice: 169.00, nem: "1987g" },
   { id: "V4", name: "King Of Bling", stock: 0, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "100", price: 99.00, oldPrice: 119.00, nem: "1258g" },
