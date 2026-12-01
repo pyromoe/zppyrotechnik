@@ -65,7 +65,7 @@ const products = [
   { id: "B7", name: "Glamour Shots (EXKLUSIV AM STAND)", stock: -1, category: "Bombenrohre", categoryClass: "F2", manufacturer: "Funke (Albert)", pieces: "10", price: 11.99, oldPrice: 14.00, nem: "90g (9g/Stk)" },
   { id: "B8", name: "Vortex Saluts", stock: 0, category: "Bombenrohre", categoryClass: "F2", manufacturer: "Funke", pieces: "10", price: 11.99, oldPrice: 14.00, nem: "63g (6,3g/Stk)" },
   { id: "B9", name: "Carcasa", stock: 4, category: "Bombenrohre", categoryClass: "F2", manufacturer: "Pyrocentury", pieces: "4", price: 9.99, oldPrice: 12.00, nem: "70g (17,5g/Stk)" },
-  { id: "B10", name: "Big Bang 15G (NEU)", stock: 9, category: "Bombenrohre", categoryClass: "F2", manufacturer: "Orion", pieces: "4", price: 9.99, oldPrice: 12.00, nem: "60g (15g/Stk)" },
+  { id: "B10", name: "Big Bang 15G (NEU)", stock: 8, category: "Bombenrohre", categoryClass: "F2", manufacturer: "Orion", pieces: "4", price: 9.99, oldPrice: 12.00, nem: "60g (15g/Stk)" },
   { id: "B11", name: "Space Shots (NEU)", stock: 10, category: "Bombenrohre", categoryClass: "F2", manufacturer: "Pulver", pieces: "5", price: 11.99, oldPrice: 14.00, nem: "95g (19g/Stk)" },
   { id: "B12", name: "Phantom Shots (NEU)", stock: 10, category: "Bombenrohre", categoryClass: "F2", manufacturer: "Pulver", pieces: "3", price: 6.99, oldPrice: 9.00, nem: "39g (13g/Stk)" },
   { id: "B13", name: "Artillery Shots (NEU)", stock: 10, category: "Bombenrohre", categoryClass: "F2", manufacturer: "Pulver", pieces: "4", price: 13.99, oldPrice: 15.00, nem: "100g (25g/Stk)" },
@@ -92,7 +92,7 @@ const products = [
   // RAKETEN
   { id: "R1", name: "Shell Show", stock: 23, category: "Raketen", categoryClass: "F2", manufacturer: "Klasek", pieces: "6", price: 39.00, oldPrice: 49.00, nem: "450g (75g/Stk)" },
   { id: "R2", name: "Mach One (ABVERKAUF!)", stock: 0, category: "Raketen", categoryClass: "F2", manufacturer: "Riakeo", pieces: "10", price: 28.99, oldPrice: 34.00, nem: "200g (20g/Stk)" },
-  { id: "R3", name: "Signature Range Rocket", stock: 3, category: "Raketen", categoryClass: "F2", manufacturer: "Klasek", pieces: "5", price: 24.99, oldPrice: 39.00, nem: "375g (75g/Stk)" },
+  { id: "R3", name: "Signature Range Rocket", stock: 2, category: "Raketen", categoryClass: "F2", manufacturer: "Klasek", pieces: "5", price: 24.99, oldPrice: 39.00, nem: "375g (75g/Stk)" },
   { id: "R6", name: "Baby-Raketen Titansalut", stock: 38, category: "Raketen", categoryClass: "F2", manufacturer: "Funke", pieces: "50", price: 7.99, oldPrice: 9.00, nem: "25g (0,5g/Stk)" },
   { id: "R7", name: "Ariane 50", stock: 21, category: "Raketen", categoryClass: "F2", manufacturer: "Riakeo", pieces: "5", price: 29.00, oldPrice: 39.00, nem: "250g (50g/Stk)" },
   { id: "R8", name: "No Limits", stock: 17, category: "Raketen", categoryClass: "F2", manufacturer: "Piromax", pieces: "4", price: 23.99, oldPrice: 29.00, nem: "176g (44g/Stk)" },
