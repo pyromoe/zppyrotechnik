@@ -50,8 +50,8 @@ const products = [
   { id: "C51", name: "Wirbelwind (NEU)", stock: 9, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "12", price: 13.99, oldPrice: 15.00, nem: "156g" },
   { id: "C52", name: "Goldweide (NEU)", stock: 4, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "12", price: 13.99, oldPrice: 15.00, nem: "180g" },
   { id: "C53", name: "Gold Cracker (NEU)", stock: 9, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "12", price: 13.99, oldPrice: 15.00, nem: "156g" },
-  { id: "C60", name: "Tigerfunken (NEU)", stock: 9, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "12", price: 13.99, oldPrice: 15.00, nem: "192g" },
-  { id: "C54", name: "Mini Blitzeria (NEU)", stock: 9, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "7", price: 4.99, oldPrice: 6.00, nem: "49g" },
+  { id: "C60", name: "Tigerfunken (NEU)", stock: 8, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "12", price: 13.99, oldPrice: 15.00, nem: "192g" },
+  { id: "C54", name: "Mini Blitzeria (NEU)", stock: 4, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "7", price: 4.99, oldPrice: 6.00, nem: "49g" },
   { id: "C55", name: "Blitzeria (NEU)", stock: 9, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "16", price: 10.99, oldPrice: 12.00, nem: "128g" },
   { id: "C56", name: "Polarstern (NEU)", stock: 10, category: "Batterien", categoryClass: "F2", manufacturer: "Pulver", shots: "7", price: 4.99, oldPrice: 6.00, nem: "75g" },
   
