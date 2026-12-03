@@ -19,7 +19,7 @@ const products = [
   { id: "C13", name: "Capri", stock: 0, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "325g" },
   { id: "C18", name: "Plasma", stock: 5, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 18.99, oldPrice: 23.00, nem: "260g" },
   { id: "C19", name: "Expression", stock: 0, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "287g" },
-  { id: "C25", name: "Opal", stock: 3, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "325g" },
+  { id: "C25", name: "Opal", stock: 1, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "325g" },
   { id: "C35", name: "Kaskade", stock: 15, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 18.99, oldPrice: 23.00, nem: "254g" },
   { id: "C36", name: "Ultramarin", stock: 0, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "325g" },
   { id: "C41", name: "Harlekin", stock: 5, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "325g" },
