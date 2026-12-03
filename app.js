@@ -15,7 +15,7 @@ const products = [
   { id: "C32", name: "Strobek", stock: 0, category: "Batterien", categoryClass: "F2", manufacturer: "Funke (Iskra)", shots: "16", price: 9.99, oldPrice: 12.00, nem: "146g" },
   { id: "C59", name: "Matrix (EXKLUSIV AM STAND)", stock: 23, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "16", price: 9.99, oldPrice: 12.00, nem: "168g" },
   { id: "C38", name: "Smaragd", stock: 16, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "10", price: 11.99, oldPrice: 14.00, nem: "138g" },
-  { id: "C33", name: "Baron Brokat (NEU)", stock: 2, category: "Batterien", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "16", price: 12.99, oldPrice: 15.00, nem: "227g" },
+  { id: "C33", name: "Baron Brokat (NEU)", stock: 1, category: "Batterien", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "16", price: 12.99, oldPrice: 15.00, nem: "227g" },
   { id: "C13", name: "Capri", stock: 0, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "325g" },
   { id: "C18", name: "Plasma", stock: 5, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 18.99, oldPrice: 23.00, nem: "260g" },
   { id: "C19", name: "Expression", stock: 0, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "287g" },
