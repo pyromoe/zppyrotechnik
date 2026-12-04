@@ -150,7 +150,7 @@ const products = [
   { id: "V16", name: "Boom Box XL (ABVERKAUF!)", stock: 0, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Pyro Specials", shots: "218", price: 299.00, oldPrice: 349.00, nem: "3974g" },
   { id: "V17", name: "Candy Mountain (NEU)", stock: 4, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "100", price: 119.00, oldPrice: 139.00, nem: "1600g" },
   { id: "V18", name: "Coconut Grove (NEU)", stock: 1, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Argento", shots: "144", price: 149.00, oldPrice: 169.00, nem: "1987g" },
-  { id: "V19", name: "Reborn Phoenix (NEU)", stock: , category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "ProXplosion", shots: "99", price: 189.00, oldPrice: 219.00, nem: "1785g" },
+  { id: "V19", name: "Reborn Phoenix (NEU)", stock: 0, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "ProXplosion", shots: "99", price: 189.00, oldPrice: 219.00, nem: "1785g" },
   { id: "V20", name: "El Toro (NEU)", stock: 9, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Lesli", shots: "101", price: 129.00, oldPrice: 149.00, nem: "1974g" },
   { id: "V21", name: "Big in Japan (EXKLUSIV AM STAND)", stock: 4, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "76", price: 89.00, oldPrice: 99.00, nem: "988g" },
   { id: "V22", name: "Final Impact (NEU)", stock: 4, category: "Verbundfeuerwerk", categoryClass: "F2", manufacturer: "Pyro Specials", shots: "92", price: 139.00, oldPrice: 149.00, nem: "1500g" },
