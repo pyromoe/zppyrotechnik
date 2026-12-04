@@ -100,7 +100,7 @@ const products = [
   { id: "R10", name: "Pfeifrakete Kal. C (3-Stufen-Cracker)", stock: 0, category: "Raketen", categoryClass: "F2", manufacturer: "Funke", pieces: "6", price: 3.99, oldPrice: 5.00, nem: "36g (6g/Stk)" },
   { id: "R11", name: "Mini Rockets (mit Pfiff und Knall)", stock: 28, category: "Raketen", categoryClass: "F2", manufacturer: "Panta", pieces: "50", price: 4.99, oldPrice: 6.00, nem: "55g (1,1g/Stk)" },
   { id: "R12", name: "Super 6 (ABVERKAUF!)", stock: 0, category: "Raketen", categoryClass: "F2", manufacturer: "Pulver", pieces: "6", price: 19.99, oldPrice: 23.00, nem: "120g (20g/Stk)" },
-  { id: "R13", name: "Knallraketen mit Pfeiffaufstieg", stock: 11, category: "Raketen", categoryClass: "F2", manufacturer: "Pulver", pieces: "10", price: 29.00, oldPrice: 34.00, nem: "200g (20g/Stk)" },
+  { id: "R13", name: "Knallraketen mit Pfeiffaufstieg", stock: 0, category: "Raketen", categoryClass: "F2", manufacturer: "Pulver", pieces: "10", price: 29.00, oldPrice: 34.00, nem: "200g (20g/Stk)" },
   { id: "R14", name: "Ronin", stock: 15, category: "Raketen", categoryClass: "F2", manufacturer: "Piromax", pieces: "6", price: 7.99, oldPrice: 9.00, nem: "42g (7g/Stk)" },
   { id: "R15", name: "Fun 4 All Pack", stock: 20, category: "Raketen", categoryClass: "F2", manufacturer: "Lesli", pieces: "122", price: 15.99, oldPrice: 19.00, nem: "117g" },
   { id: "R17", name: "Ariane 38", stock: 19, category: "Raketen", categoryClass: "F2", manufacturer: "Riakeo", pieces: "6", price: 18.99, oldPrice: 24.00, nem: "120g (20g/Stk)" },
