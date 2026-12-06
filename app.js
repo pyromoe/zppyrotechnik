@@ -41,7 +41,7 @@ const products = [
   { id: "C12", name: "Monster (ABVERKAUF!)", stock: 0, category: "Batterien", categoryClass: "F2", manufacturer: "Riakeo", shots: "24", price: 49.00, oldPrice: 59.00, nem: "492g" },
   { id: "C21", name: "Zaplon", stock: 0, category: "Batterien", categoryClass: "F2", manufacturer: "Funke (Iskra)", shots: "33", price: 39.00, oldPrice: 49.00, nem: "494g" },
   { id: "C22", name: "Sakkara", stock: 7, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "40", price: 49.00, oldPrice: 59.00, nem: "500g" },
-  { id: "C46", name: "Splendor (NEU)", stock: 7, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "36", price: 34.99, oldPrice: 39.00, nem: "497g" },
+  { id: "C46", name: "Splendor (NEU)", stock: 5, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "36", price: 34.99, oldPrice: 39.00, nem: "497g" },
   { id: "C58", name: "Celestia (NEU)", stock: 3, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "36", price: 39.00, oldPrice: 49.00, nem: "493g" },
   { id: "C47", name: "Dahliencracker (NEU)", stock: 10, category: "Batterien", categoryClass: "F2", manufacturer: "Funke", shots: "36", price: 44.99, oldPrice: 49.00, nem: "497g" },
   { id: "C48", name: "Dynamite (EXKLUSIV AM STAND)", stock: -1, category: "Batterien", categoryClass: "F2", manufacturer: "ProXplosion", shots: "26", price: 39.00, nem: "499g" },
