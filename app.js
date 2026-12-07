@@ -86,7 +86,7 @@ const products = [
   { id: "K11-B", name: "China Böller D (Schinken)", stock: 3, category: "Böller/Knaller", categoryClass: "F2", manufacturer: "Pulver", pieces: "80", price: 59.00, oldPrice: 69.00, nem: "-" },
   { id: "K12", name: "Super Böller I (Einzelpackung)", stock: 45, category: "Böller/Knaller", categoryClass: "F2", manufacturer: "Pulver", pieces: "4", price: 3.99, oldPrice: 5.00, nem: "-" },
   { id: "K13", name: "Super Böller II (Einzelpackung)", stock: 32, category: "Böller/Knaller", categoryClass: "F2", manufacturer: "Pulver", pieces: "4", price: 4.49, oldPrice: 6.00, nem: "-" },
-  { id: "K14", name: "El Boomba (NEU)", stock: 4, category: "Böller/Knaller", categoryClass: "F2", manufacturer: "Pulver", pieces: "20", price: 4.99, oldPrice: 6.00, nem: "60g (3g/Stk)" },
+  { id: "K14", name: "El Boomba (EXKLUSIV AM STAND)", stock: -1, category: "Böller/Knaller", categoryClass: "F2", manufacturer: "Pulver", pieces: "20", price: 4.99, oldPrice: 6.00, nem: "60g (3g/Stk)" },
   
 
   // RAKETEN
