@@ -26,7 +26,7 @@ const products = [
   { id: "C44", name: "Veronica", stock: 10, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "325g" },
   { id: "C1", name: "Scorpio", stock: 10, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "325g" },
   { id: "C34", name: "Orchid", stock: 2, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 18.99, oldPrice: 23.00, nem: "260g" },
-  { id: "C45", name: "Impression (NEU)", stock: 4, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "267g" },
+  { id: "C45", name: "Impression (NEU)", stock: 3, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "13", price: 19.99, oldPrice: 23.00, nem: "267g" },
   { id: "C20", name: "Aeon", stock: 10, category: "Batterien", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "7", price: 3.99, oldPrice: 5.00, nem: "56g" },
   { id: "C40", name: "Asoka", stock: 10, category: "Batterien", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "7", price: 3.99, oldPrice: 5.00, nem: "56g" },
   { id: "C57", name: "Aidos (NEU)", stock: 10, category: "Batterien", categoryClass: "F2", manufacturer: "Funke (Albert)", shots: "7", price: 3.99, oldPrice: 5.00, nem: "56g" },
