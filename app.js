@@ -199,7 +199,10 @@ function formatPrice(value) {
 
 function stockInfo(product) {
   if (product.stock === 0) return { text: "Ausverkauft", cls: "is-out" };
-  if (product.stock === -1) return { text: "Bald verfügbar", cls: "is-soon" };
+  if (product.stock === -1) {
+    if (/exklusiv am stand/i.test(product.name)) return { text: "Nur am Stand", cls: "is-soon" };
+    return { text: "Bald verfügbar", cls: "is-soon" };
+  }
   const lowLimit = product.category === "Verbundfeuerwerk" ? 3 : 9;
   if (product.stock <= lowLimit) return { text: `Noch ${product.stock} Stk.`, cls: "is-low" };
   return { text: "Verfügbar", cls: "is-ok" };
@@ -387,7 +390,7 @@ function renderProducts() {
             soldOut
               ? "Ausverkauft"
               : comingSoon
-                ? "Bald verfügbar"
+                ? stock.text
                 : "In den Warenkorb"
           }
         </button>
