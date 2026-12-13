@@ -90,11 +90,11 @@ const products = [
   
 
   // RAKETEN
-  { id: "R1", name: "Shell Show", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Klasek", pieces: "6", price: 39.00, oldPrice: 49.00, nem: "450g (75g/Stk)" },
+  { id: "R1", name: "Shell Show", stock: 9, category: "Raketen", categoryClass: "F2", manufacturer: "Klasek", pieces: "6", price: 39.00, oldPrice: 49.00, nem: "450g (75g/Stk)" },
   { id: "R2", name: "Mach One (ABVERKAUF!)", stock: 0, category: "Raketen", categoryClass: "F2", manufacturer: "Riakeo", pieces: "10", price: 28.99, oldPrice: 34.00, nem: "200g (20g/Stk)" },
   { id: "R3", name: "Signature Range Rocket (EXKLUSIV AM STAND)", stock: -1, category: "Raketen", categoryClass: "F2", manufacturer: "Klasek", pieces: "5", price: 24.99, oldPrice: 39.00, nem: "375g (75g/Stk)" },
   { id: "R6", name: "Baby-Raketen Titansalut", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Funke", pieces: "50", price: 7.99, oldPrice: 9.00, nem: "25g (0,5g/Stk)" },
-  { id: "R7", name: "Ariane 50", stock: 21, category: "Raketen", categoryClass: "F2", manufacturer: "Riakeo", pieces: "5", price: 29.00, oldPrice: 39.00, nem: "250g (50g/Stk)" },
+  { id: "R7", name: "Ariane 50", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Riakeo", pieces: "5", price: 29.00, oldPrice: 39.00, nem: "250g (50g/Stk)" },
   { id: "R8", name: "No Limits", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Piromax", pieces: "4", price: 23.99, oldPrice: 29.00, nem: "176g (44g/Stk)" },
   { id: "R9", name: "Pyro Party Family Pack", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Lesli", pieces: "137", price: 11.99, oldPrice: 15.00, nem: "95g" },
   { id: "R10", name: "Pfeifrakete Kal. C (3-Stufen-Cracker)", stock: 0, category: "Raketen", categoryClass: "F2", manufacturer: "Funke", pieces: "6", price: 3.99, oldPrice: 5.00, nem: "36g (6g/Stk)" },
@@ -105,7 +105,7 @@ const products = [
   { id: "R15", name: "Fun 4 All Pack", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Lesli", pieces: "122", price: 15.99, oldPrice: 19.00, nem: "117g" },
   { id: "R17", name: "Ariane 38", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Riakeo", pieces: "6", price: 18.99, oldPrice: 24.00, nem: "120g (20g/Stk)" },
   { id: "R16", name: "Silberblitz Raketen (NEU)", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Funke", pieces: "10", price: 11.99, oldPrice: 14.00, nem: "60g (6g/Stk)" },
-  { id: "R18", name: "Top 10 (NEU)", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Pulver", pieces: "10", price: 29.00, oldPrice: 34.00, nem: "200g (20g/Stk)" },
+  { id: "R18", name: "Top 10 (NEU)", stock: 8, category: "Raketen", categoryClass: "F2", manufacturer: "Pulver", pieces: "10", price: 29.00, oldPrice: 34.00, nem: "200g (20g/Stk)" },
   { id: "R19", name: "Kosmos Sredni (NEU)", stock: 10, category: "Raketen", categoryClass: "F2", manufacturer: "Funke (Iskra)", pieces: "12", price: 15.99, oldPrice: 19.00, nem: "190g (16g/Stk)" },
   
   // LEUCHTFEUERWERK
