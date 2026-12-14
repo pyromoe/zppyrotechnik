@@ -965,12 +965,41 @@ function lockOrderForm() {
     .order-closed-note strong {
       color: #ff8a00;
     }
+    .price-banner {
+      margin: 0 0 24px;
+      padding: 16px 20px;
+      border: 1px solid rgba(255, 122, 0, 0.55);
+      border-left: 5px solid #ff7a00;
+      border-radius: 14px;
+      background: rgba(255, 122, 0, 0.10);
+      color: #e8e8e8;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .price-banner strong {
+      color: #ff8a00;
+    }
+    .price-banner a {
+      color: #ff7a00;
+      text-decoration: underline;
+    }
     .order-closed-note a {
       color: #ff7a00;
       text-decoration: underline;
     }
   `;
   document.head.appendChild(style);
+
+  // Hinweis-Banner über den Produkten: Online-Preise gelten nicht am Stand
+  if (productsContainer && !document.querySelector(".price-banner")) {
+    const banner = document.createElement("div");
+    banner.className = "price-banner";
+    banner.innerHTML = `
+      <strong>Hinweis:</strong> Die angezeigten Preise sind Online-Vorbestellpreise
+      und gelten nicht beim <a href="verkauf.html">Vor Ort Verkauf ab 19.12.</a>
+    `;
+    productsContainer.parentNode.insertBefore(banner, productsContainer);
+  }
 
   const submitButton = orderForm.querySelector('button[type="submit"]');
   if (submitButton) {
