@@ -3,7 +3,7 @@
 // true  = Shop geschlossen, statt der Produkte erscheint ein Hinweis
 // false = Shop normal geöffnet
 // =========================================
-const WARTUNGSMODUS = true;
+const WARTUNGSMODUS = false;
 const WIEDERERÖFFNUNG = "15.01.2027";
 
 const products = [
