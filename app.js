@@ -7,7 +7,7 @@ const WARTUNGSMODUS = true;
 const WIEDERERÖFFNUNG = "15.01.2027";
 
 const products = [
-  // FEUERWERKSBATTERIEN 
+  // FEUERWERKSBATTERIEN
   { id: "C2", name: "Wintersun", stock: -2, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "16", price: 8.99, oldPrice: 12.00, nem: "134g" },
   { id: "C17", name: "Firlefanz", stock: -2, category: "Batterien", categoryClass: "F2", manufacturer: "Argento", shots: "16", price: 8.99, oldPrice: 12.00, nem: "135g" },
   { id: "C6", name: "Blitz Rums 16 (ABVERKAUF!)", stock: -2, category: "Batterien", categoryClass: "F2", manufacturer: "Funke (Iskra)", shots: "16", price: 8.99, oldPrice: 12.00, nem: "80g" },
